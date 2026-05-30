@@ -4,135 +4,176 @@
 
 Definição de como o software é estruturado em termos dos componentes que fazem parte da solução e do ambiente de hospedagem da aplicação.
 
-![Arquitetura da Solução](img/api_web_mobile.png)
 
 ## Diagrama de Classes
 
 O diagrama de classes ilustra graficamente como será a estrutura do software, e como cada uma das classes da sua estrutura estarão interligadas. Essas classes servem de modelo para materializar os objetos que executarão na memória.
 
-As referências abaixo irão auxiliá-lo na geração do artefato “Diagrama de Classes”.
+![Arquitetura da Solução](img/api_web_mobile.png)<img width="1400" height="900" alt="DIAGRAMA DE CLASSES (2)" src="https://github.com/user-attachments/assets/44ebc4d9-9ec6-4a21-b514-957f4070cf12" />
 
-> - [Diagramas de Classes - Documentação da IBM](https://www.ibm.com/docs/pt-br/rational-soft-arch/9.6.1?topic=diagrams-class)
-> - [O que é um diagrama de classe UML? | Lucidchart](https://www.lucidchart.com/pages/pt/o-que-e-diagrama-de-classe-uml)
+
 
 ## Documentação do Banco de Dados MongoDB
 
 Este documento descreve a estrutura e o esquema do banco de dados não relacional utilizado por nosso projeto, baseado em MongoDB. O MongoDB é um banco de dados NoSQL que armazena dados em documentos JSON (ou BSON, internamente), permitindo uma estrutura flexível e escalável para armazenar e consultar dados.
-
+<img width="1700" height="1150" alt="DIAGRAMA DE DOCUMENTOS" src="https://github.com/user-attachments/assets/535a291d-e91b-43e6-8f29-628764437c56" />
 ## Esquema do Banco de Dados
-### Coleção: users
-Armazena as informações dos usuários do sistema.
 
-Estrutura do Documento
+### Coleção: notificacoes
 
+A aplicação utiliza o MongoDB como banco de dados NoSQL, armazenando os dados em formato de documentos dentro da coleção "notificacoes".
+
+###  Estrutura de Documento
 ```Json
 {
-    "_id": "ObjectId('5f7e1bbf9b2a4f1a9c38b9a1')",
-    "name": "John Doe",
-    "email": "john.doe@example.com",
-    "passwordHash": "hash_da_senha",
-    "roles": ["admin", "user"],
-    "createdAt": "2024-08-29T10:00:00Z",
-    "updatedAt": "2024-08-29T12:00:00Z"
+  "id": 1,
+  "clienteId": 10,
+  "clienteNome": "João",
+  "cobrador": "Maria",
+  "mensagem": "Pagamento pendente",
+  "lida": false,
+  "data": "2026-04-12",
+  "dataCriacao": "2026-04-12",
+  "tipo": "Cobranca",
+  "valor": 150.00,
+  "dataVencimento": "2026-04-15"
 }
 ```
 
-#### Descrição dos Campos
-> - <strong>_id:</strong> Identificador único do usuário gerado automaticamente pelo MongoDB.
-> - <strong>name:</strong> Nome completo do usuário.
-> - <strong>email:</strong> Endereço de email do usuário.
-> - <strong>passwordHash:</strong> Hash da senha do usuário.
-> - <strong>roles:</strong> Lista de papéis atribuídos ao usuário (por exemplo, admin, user).
-> - <strong>createdAt:</strong> Data e hora de criação do usuário.
-> - <strong>updatedAt:</strong> Data e hora da última atualização dos dados do usuário.
+###  Descrição dos Campos Notificação
 
-### Coleção: products
-Armazena as informações dos produtos disponíveis no sistema.
+> - <strong>Id (int):</strong> identificador único da notificação
+> - <strong>ClienteId (int):</strong> identificador do cliente
+> - <strong>ClienteNome (string):</strong> nome do cliente
+> - <strong>Cobrador (string):</strong> nome do cobrador responsável
+> - <strong>Mensagem (string, opcional):</strong> conteúdo da notificação
+> - <strong>Lida (bool):</strong> indica se a notificação foi visualizada
+> - <strong>Data (DateTime):</strong> data da notificação
+> - <strong>DataCriacao (DateTime):</strong> data de criação do registro
+> - <strong>EmprestimoId (int, opcional):</strong> referência ao empréstimo
+> - <strong>Tipo (string):</strong> tipo da notificação (ex: cobrança)
+> - <strong>Valor (decimal):</strong> valor da cobrança
+> - <strong>DataVencimento (DateTime):</strong> data de vencimento
 
+---
+
+### Coleção: clientes
+
+A aplicação utiliza o MongoDB como banco de dados NoSQL, armazenando os dados em formato de documentos dentro da coleção "clientes".
+
+###  Estrutura de Documento
 ```Json
 {
-    "_id": "ObjectId('5f7e1ccf9b2a4f1a9c38b9a2')",
-    "name": "Produto Exemplo",
-    "description": "Descrição detalhada do produto.",
-    "price": 99.99,
-    "category": "Categoria Exemplo",
-    "stock": 100,
-    "createdAt": "2024-08-29T10:30:00Z",
-    "updatedAt": "2024-08-29T11:30:00Z"
+  "id": 1,
+  "nome": "João Silva",
+  "cpf": "123.456.789-00",
+  "telefone": "(31) 99999-9999",
+  "endereco": "Rua A, 123",
+  "email": "joao@email.com",
+  "descricao": "Cliente frequente"
+}
+```
+### Descrição dos Campos Cliente
+
+> - <strong>Id (int):</strong> identificador único do cliente
+> - <strong>Nome (string, obrigatório):</strong> nome do cliente
+> - <strong>CPF (string, opcional):</strong> CPF do cliente
+> - <strong>Telefone (string, opcional):</strong> telefone para contato
+> - <strong>Endereco (string, opcional):</strong> endereço do cliente
+> - <strong>Email (string, opcional):</strong> e-mail do cliente
+> - <strong>Descricao (string, opcional):</strong> observações ou informações adicionais
+
+---
+
+### Coleção: emprestimos
+
+A aplicação utiliza o MongoDB como banco de dados NoSQL, armazenando os dados em formato de documentos dentro da coleção "emprestimos".
+
+###  Estrutura de Documento
+```Json
+{
+  "id": 1,
+  "clienteId": 10,
+  "cliente": "João Silva",
+  "cobrador": "Maria",
+  "valor": 1000.00,
+  "taxaJuros": 0.10,
+  "valorFinal": 1100.00,
+  "dataEmprestimo": "2026-04-12",
+  "dataVencimento": "2026-05-12",
+  "pago": false,
+  "dataPagamento": null,
+  "status": "Pendente"
 }
 ```
 
-#### Descrição dos Campos
-> - <strong>_id:</strong> Identificador único do usuário gerado automaticamente pelo MongoDB.
-> - <strong>name:</strong> Nome completo do usuário.
-> - <strong>email:</strong> Endereço de email do usuário.
-> - <strong>passwordHash:</strong> Hash da senha do usuário.
-> - <strong>roles:</strong> Lista de papéis atribuídos ao usuário (por exemplo, admin, user).
-> - <strong>createdAt:</strong> Data e hora de criação do usuário.
-> - <strong>updatedAt:</strong> Data e hora da última atualização dos dados do usuário.
+### Descrição dos Campos Empréstimo
 
-### Coleção: products
-Armazena as informações dos produtos disponíveis no sistema.
+> - <strong>Id (int):</strong> identificador único do empréstimo
+> - <strong>ClienteId (int):</strong> identificador do cliente relacionado
+> - <strong>Cliente (string):</strong> nome do cliente
+> - <strong>Cobrador (string):</strong> nome do cobrador responsável
+> - <strong>Valor (decimal):</strong> valor inicial do empréstimo
+> - <strong>TaxaJuros (decimal):</strong> taxa de juros aplicada
+> - <strong>ValorFinal (decimal):</strong> valor total com juros
+> - <strong>DataEmprestimo (DateTime):</strong> data em que o empréstimo foi realizado
+> - <strong>DataVencimento (DateTime):</strong> data limite para pagamento
+> - <strong>Pago (bool):</strong> indica se o empréstimo foi quitado
+> - <strong>DataPagamento (DateTime, opcional):</strong> data em que o pagamento foi realizado
+> - <strong>Status (enum):</strong> status do pagamento (Pendente ou Pago)
 
-Estrutura do Documento
+---
+
+### Coleção: reports
+
+A aplicação utiliza o MongoDB como banco de dados NoSQL, armazenando os dados em formato de documentos dentro da coleção "reports".
+
+###  Estrutura de Documento
+```Json
+{
+  "id": 1,
+  "dataInicio": "2026-04-01",
+  "dataFim": "2026-04-30",
+  "tipo": "Financeiro",
+  "formato": "PDF",
+  "geradoEm": "2026-04-12",
+  "cobrador": "Maria"
+}
+```
+### Descrição dos Campos Report
+
+> - <strong>Id (int):</strong> identificador único do relatório
+> - <strong>DataInicio (DateTime):</strong> data inicial do período analisado
+> - <strong>DataFim (DateTime):</strong> data final do período analisado
+> - <strong>Tipo (string):</strong> tipo do relatório (ex: financeiro, cobranças, etc.)
+> - <strong>Formato (string):</strong> formato do relatório gerado (ex: PDF, Excel)
+> - <strong>GeradoEm (DateTime):</strong> data em que o relatório foi gerado
+> - <strong>Cobrador (string):</strong> nome do cobrador relacionado ao relatório
+
+---
+
+### Coleção: usuarios
+
+A aplicação utiliza o MongoDB como banco de dados NoSQL, armazenando os dados em formato de documentos dentro da coleção "usuarios".
+
+### Estrutura de Documento
 
 ```Json
 {
-    "_id": "ObjectId('5f7e1ccf9b2a4f1a9c38b9a2')",
-    "name": "Produto Exemplo",
-    "description": "Descrição detalhada do produto.",
-    "price": 99.99,
-    "category": "Categoria Exemplo",
-    "stock": 100,
-    "createdAt": "2024-08-29T10:30:00Z",
-    "updatedAt": "2024-08-29T11:30:00Z"
+  "id": "6618f1c2a1234b5c6789d012",
+  "nome": "Alex Junio",
+  "email": "alex@email.com",
+  "senha": "$2a$10$abcdefg123456789hashbcrypt"
 }
 ```
+### Descrição dos Campos Usuario
+> - <strong>Id (string - ObjectId):</strong> identificador único do usuário gerado pelo MongoDB
+> - <strong>Nome (string):</strong> nome do usuário
+> - <strong>Email (string):</strong> e-mail do usuário (utilizado para login)
+> - <strong>Senha (string):</strong> senha criptografada utilizando hash (bcrypt)
 
-#### Descrição dos Campos
-> - <strong>_id:</strong> Identificador único do produto gerado automaticamente pelo MongoDB.
-> - <strong>name:</strong> Nome do produto.
-> - <strong>description:</strong> Descrição detalhada do produto.
-> - <strong>price:</strong> Preço do produto.
-> - <strong>category:</strong> Categoria à qual o produto pertence.
-> - <strong>stock:</strong> Quantidade de produtos em estoque.
-> - <strong>createdAt:</strong> Data e hora de criação do produto.
-> - <strong>updatedAt:</strong> Data e hora da última atualização dos dados do produto.
+---
 
-### Coleção: orders
-Armazena as informações dos pedidos feitos pelos usuários.
-
-Estrutura do Documento
-
-```Json
-{
-    "_id": "ObjectId('5f7e1ddf9b2a4f1a9c38b9a3')",
-    "userId": "ObjectId('5f7e1bbf9b2a4f1a9c38b9a1')",
-    "products": [
-        {
-            "productId": "ObjectId('5f7e1ccf9b2a4f1a9c38b9a2')",
-            "quantity": 2,
-            "price": 99.99
-        }
-    ],
-    "totalPrice": 199.98,
-    "status": "pending",
-    "createdAt": "2024-08-29T11:00:00Z",
-    "updatedAt": "2024-08-29T11:30:00Z"
-}
-```
-
-#### Descrição dos Campos
-> - <strong>_id:</strong> Identificador único do pedido gerado automaticamente pelo MongoDB.
-> - <strong>userId:</strong> Referência ao identificador do usuário que fez o pedido.
-> - <strong>products:</strong> Lista de produtos incluídos no pedido, cada um com:
-> - <strong>productId:</strong> Identificador do produto.
-> - <strong>quantity:</strong> Quantidade do produto pedido.
-> - <strong>price:</strong> Preço unitário do produto no momento do pedido.
-> - <strong>totalPrice:</strong> Preço total do pedido (soma de todos os itens).
-> - <strong>status:</strong> Status atual do pedido (por exemplo, pending, shipped, delivered).
-> - <strong>createdAt:</strong> Data e hora de criação do pedido.
-> - <strong>updatedAt:</strong> Data e hora da última atualização dos dados do pedido.
 
 ### Boas Práticas
 
