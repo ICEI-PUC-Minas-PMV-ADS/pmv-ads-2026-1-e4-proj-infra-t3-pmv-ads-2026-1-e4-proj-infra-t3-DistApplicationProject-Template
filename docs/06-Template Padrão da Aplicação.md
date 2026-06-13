@@ -2,7 +2,11 @@
 
 <span style="color:red">Pré-requisitos: <a href="2-Especificação do Projeto.md"> Especificação do Projeto</a></span>, <a href="3-Projeto de Interface.md"> Projeto de Interface</a>, <a href="4-Metodologia.md"> Metodologia</a>
 
-Layout padrão das aplicações web e mobile que serão utilizado em todas as páginas com a definição de identidade visual, aspectos de responsividade e iconografia.
+![Template padrao silver](img/silverwire/templatepadraomob.png)
+![Exemplo de Wireframe](img/silverwire/bemvindo.png)
+![Exemplo de Wireframe](img/silverwire/loginmobi.png)
+
+Layout padrão das aplicações web e mobile que serão utilizadas em todas as páginas com a definição de identidade visual, aspectos de responsividade e iconografia.
 
 > **Links Úteis**:
 >

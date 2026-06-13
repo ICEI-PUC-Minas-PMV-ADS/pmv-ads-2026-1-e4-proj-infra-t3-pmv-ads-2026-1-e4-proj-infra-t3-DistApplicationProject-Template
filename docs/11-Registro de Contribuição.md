@@ -1,140 +1,257 @@
 # Documentação do Projeto de Trabalho em Equipe
 
-Este é um exemplo de documento para a documentação das etapas e contribuição de cada membro. É importante salientar que todos os membros devem participar ativamente em todas as etapas e, nas etapas de desenvolvimento é impressindível que todos tenham atividades de desenvolvimento. <strong>Este arquivo deve refletir a execução das tarefas de cada aluno por etapa e estar em consonância com as ferramentas de gestão de tempo utilizadas pelo grupo, contando principalmente o tempo de início e termino de cada tarefa.</strong>
+# Silver App Gestão Financeira
 
 ## Visão Geral
 
-Este documento detalha as etapas e responsabilidades do trabalho em equipe para o desenvolvimento de um projeto. O projeto está dividido em cinco etapas principais, cada uma com suas respectivas tarefas e prazos. Cada membro da equipe é responsável por completar as tarefas atribuídas e colaborar com os demais para garantir o sucesso do projeto.
+O **Silver App Gestão Financeira** é uma aplicação distribuída desenvolvida para auxiliar usuários no controle financeiro pessoal por meio de uma plataforma integrada composta por API, aplicação Web e aplicação Mobile.
 
-## Etapa 1: Levantamento
-
-### Objetivo
-
-Coletar e documentar todos os requisitos necessários para o desenvolvimento do projeto.
-
-### Tarefas
-
-- **Reunião com stakeholders**: Realizar reuniões com as partes interessadas para entender as necessidades e expectativas.
-- **Levantamento de requisitos**: Documentar os requisitos funcionais e não funcionais do projeto.
-- **Análise de viabilidade**: Avaliar a viabilidade técnica e econômica do projeto.
-
-### Responsáveis
-
-- **Analista de Requisitos**: Nome do analista
-- **Gerente de Projeto**: Nome do gerente
-
-### Prazo
-
-- **Data de conclusão**: YYYY-MM-DD
+Este documento apresenta um resumo das atividades realizadas em cada etapa do projeto, bem como as contribuições individuais dos integrantes da equipe.
 
 ---
 
-## Etapa 2: Desenvolvimento Backend
+# 📌 Etapa 1 - Planejamento e Levantamento de Requisitos
 
-### Objetivo
+### Resumo
 
-Desenvolver a lógica de negócio e os serviços de backend do projeto.
+- Definição do escopo do projeto.
+- Levantamento dos requisitos funcionais e não funcionais.
+- Definição da arquitetura da solução.
+- Planejamento das atividades e organização da equipe.
 
-### Tarefas
+### 📅 Prazo
 
-- **Desenvolvimento da API**: Implementar as APIs necessárias para o funcionamento do sistema.
-- **Gestão de Banco de Dados**: Projetar e implementar o banco de dados.
-- **Testes Unitários**: Criar e executar testes unitários para garantir a qualidade do código backend.
+**Conclusão:** 06/03/2026
 
-### Responsáveis
+### 👨‍💻 Contribuições Individuais
 
-- **Desenvolvedor Backend**: Nome do desenvolvedor
-- **Engenheiro de Dados**: Nome do engenheiro
+#### Adrian Sodré da Silva
+- _Preencher_
 
-### Prazo
+#### Aécio Ribeiro Dantas Neto
+- _Preencher_
 
-- **Data de conclusão**: YYYY-MM-DD
+#### Nathan David Reis
+- _Preencher_
 
----
+#### Victor da Silva Folgado
+- Aprimoramento da introdução do projeto, tornando a contextualização mais clara e objetiva.
+- Revisão e complementação da descrição do problema abordado pela aplicação.
+- Ampliação do conteúdo documental com acréscimo de informações relevantes para o entendimento da proposta.
+- Definição e detalhamento do público-alvo, incluindo características e necessidades dos usuários.
+- Inclusão e documentação do Diagrama de Casos de Uso para representar as funcionalidades principais do sistema.
+- Revisão geral da documentação da etapa, contribuindo para maior organização, clareza e qualidade do material entregue.
 
-## Etapa 3: Desenvolvimento Web
+#### Vinícius Soares Pires e Luz
+- _Preencher_
 
-### Objetivo
-
-Desenvolver a interface web do projeto, garantindo uma experiência de usuário eficaz e responsiva.
-
-### Tarefas
-
-- **Desenvolvimento Frontend**: Criar a interface de usuário utilizando as tecnologias web escolhidas.
-- **Integração com Backend**: Integrar o frontend com as APIs desenvolvidas na etapa anterior.
-- **Testes de Interface**: Realizar testes de usabilidade e interface para assegurar a qualidade da aplicação web.
-
-### Responsáveis
-
-- **Desenvolvedor Frontend**: Nome do desenvolvedor
-- **Designer UI/UX**: Nome do designer
-
-### Prazo
-
-- **Data de conclusão**: YYYY-MM-DD
+#### Yago Lopes Miranda
+- _Preencher_
 
 ---
 
-## Etapa 4: Desenvolvimento Mobile
+# =====================================================================
 
-### Objetivo
+# 📌 Etapa 2 - Desenvolvimento do Back-end e Web API
 
-Desenvolver a aplicação mobile do projeto, adaptando as funcionalidades para dispositivos móveis.
+### Resumo
 
-### Tarefas
+- Desenvolvimento da Web API REST.
+- Implementação da autenticação de usuários.
+- Definição de rotas e recursos.
+- Integração com banco de dados NoSQL.
+- Documentação da arquitetura e da API.
 
-- **Desenvolvimento Mobile**: Implementar a versão mobile do projeto para Android e iOS.
-- **Integração com Backend**: Garantir que a aplicação mobile se comunique corretamente com o backend.
-- **Testes em Dispositivos**: Realizar testes em diferentes dispositivos móveis para assegurar compatibilidade e desempenho.
+### 📅 Prazo
 
-### Responsáveis
+**Conclusão:** 15/04/2026
 
-- **Desenvolvedor Mobile**: Nome do desenvolvedor
-- **QA Mobile**: Nome do engenheiro de qualidade
+### 👨‍💻 Contribuições Individuais
 
-### Prazo
+#### Adrian Sodré da Silva
+- _Preencher_
 
-- **Data de conclusão**: YYYY-MM-DD
+#### Aécio Ribeiro Dantas Neto
+- _Preencher_
 
----
+#### Nathan David Reis
+- _Preencher_
 
-## Etapa 5: Homologação e Apresentação da Solução Produzida
+#### Victor da Silva Folgado
+- Desenvolvimento e documentação dos wireframes da aplicação.
+- Criação e organização dos protótipos iniciais no Figma.
+- Inclusão de imagens dos wireframes na documentação do projeto.
+- Disponibilização do link de acesso ao protótipo para a equipe.
+- Revisão dos fluxos de navegação e validação da estrutura visual proposta.
+- Apoio na organização da documentação da interface e definição da experiência do usuário.
+- Ajuda no início do desenvolvimento
 
-### Objetivo
+#### Vinícius Soares Pires e Luz
+- _Preencher_
 
-Garantir que a solução desenvolvida esteja pronta para produção e apresentar o projeto às partes interessadas.
-
-### Tarefas
-
-- **Homologação**: Realizar testes finais com os stakeholders para validar a solução.
-- **Correção de Bugs**: Corrigir quaisquer problemas encontrados durante a homologação.
-- **Apresentação Final**: Preparar e conduzir a apresentação da solução final para os stakeholders.
-
-### Responsáveis
-
-- **Líder de Homologação**: Nome do líder
-- **Gerente de Projeto**: Nome do gerente
-
-### Prazo
-
-- **Data de conclusão**: YYYY-MM-DD
+#### Yago Lopes Miranda
+- _Preencher_
 
 ---
 
-## Comunicação e Colaboração
+# =====================================================================
 
-### Ferramentas de Comunicação
+# 📌 Etapa 3 - Desenvolvimento do Front-end Web
 
-- **Slack**: Para comunicação diária e rápida.
-- **Trello**: Para gerenciamento de tarefas e acompanhamento do progresso.
-- **GitHub**: Para versionamento de código e revisão de pull requests.
+### Resumo
 
-### Reuniões Regulares
+- Desenvolvimento da aplicação Web.
+- Integração com a Web API.
+- Criação das telas e fluxos de navegação.
+- Desenvolvimento de wireframes e protótipos.
+- Implementação de dashboards e indicadores.
+- Realização de testes de unidade e integração.
 
-- **Reunião semanal**: Toda segunda-feira às 10h.
-- **Reunião de revisão**: Ao final de cada etapa para revisar o progresso e ajustar o plano.
+### 📅 Prazo
+
+**Conclusão:** 15/05/2026
+
+### 👨‍💻 Contribuições Individuais
+
+#### Adrian Sodré da Silva
+- _Preencher_
+
+#### Aécio Ribeiro Dantas Neto
+- _Preencher_
+
+#### Nathan David Reis
+- _Preencher_
+
+#### Victor da Silva Folgado
+- Implementação das funcionalidades de receitas e despesas no sistema.
+- Criação das rotas relacionadas às transações financeiras.
+- Desenvolvimento das telas de receitas e despesas no Front-end Web.
+- Ajustes e manutenção da estrutura do projeto durante a integração entre Front-end e Back-end.
+- Participação na validação das funcionalidades implementadas.
+- Revisão geral da interface e correção de inconsistências identificadas durante os testes.
+- Produção e gravação do vídeo de apresentação da etapa.
+
+#### Vinícius Soares Pires e Luz
+- _Preencher_
+
+#### Yago Lopes Miranda
+- _Preencher_
 
 ---
 
+# =====================================================================
 
+# 📌 Etapa 4 - Desenvolvimento do Front-end Mobile
 
+### Resumo
+
+- Desenvolvimento da aplicação Mobile.
+- Integração com a Web API.
+- Implementação das telas e navegação do aplicativo.
+- Criação de protótipos e documentação.
+- Desenvolvimento de testes de unidade, integração e sistema.
+
+### 📅 Prazo
+
+**Conclusão:** 15/06/2026
+
+### 👨‍💻 Contribuições Individuais
+
+#### Adrian Sodré da Silva
+- _Preencher_
+
+#### Aécio Ribeiro Dantas Neto
+- _Preencher_
+
+#### Nathan David Reis
+- _Preencher_
+
+#### Victor da Silva Folgado
+- Criação dos wireframes da aplicação Mobile.
+- Organização e documentação dos protótipos desenvolvidos no Figma.
+- Adição de novas referências à documentação do projeto.
+- Implementação do CRUD da tela de transações.
+- Desenvolvimento da funcionalidade de exclusão de transações.
+- Correções e melhorias na tela de transações.
+- Revisão e ajustes em funcionalidades já existentes.
+- Apoio nos testes e validação das funcionalidades implementadas.
+#### Vinícius Soares Pires e Luz
+- _Preencher_
+
+#### Yago Lopes Miranda
+- _Preencher_
+
+---
+
+# =====================================================================
+
+# 📌 Etapa 5 - Diagnóstico, Entrega da Solução e Apresentação
+
+### Resumo
+
+- Consolidação da documentação do projeto.
+- Avaliação das tecnologias utilizadas.
+- Elaboração das considerações finais.
+- Análise crítica da solução desenvolvida.
+- Preparação da apresentação final.
+- Gravação do vídeo demonstrativo.
+
+### 📅 Prazo
+
+**Conclusão:** 30/06/2026
+
+### 👨‍💻 Contribuições Individuais
+
+#### Adrian Sodré da Silva
+- _Preencher_
+
+#### Aécio Ribeiro Dantas Neto
+- _Preencher_
+
+#### Nathan David Reis
+- _Preencher_
+
+#### Victor da Silva Folgado
+- _Preencher_
+
+#### Vinícius Soares Pires e Luz
+- _Preencher_
+
+#### Yago Lopes Miranda
+- _Preencher_
+
+---
+
+# =====================================================================
+
+# 📊 Kanban e Contribuições da Equipe
+
+## Quadro Kanban
+
+> Inserir aqui os prints do quadro Kanban do GitHub Projects.
+
+### Print 1
+
+![Kanban 1](img/kanbanimgs/contrikanban2.png)
+
+### Print 2
+
+![Kanban 2](img/kanbanimgs/kanbancontribui1.png)
+
+---
+
+## Histórico de Contribuições
+
+> Inserir aqui os prints das contribuições dos integrantes no GitHub.
+
+### Contribuições da Equipe
+
+![Contribuições](./assets/contribuicoes.png)
+
+---
+
+# =====================================================================
+
+# ✅ Projeto Finalizado
+
+O **Silver App Gestão Financeira** foi concluído com a entrega de todas as etapas previstas, incluindo planejamento, desenvolvimento da API, aplicação Web, aplicação Mobile, documentação técnica e apresentação final.
