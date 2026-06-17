@@ -1,52 +1,66 @@
-# TÍTULO DO PROJETO
+<div align="center">
+  <img src="./docs/img/logo.jpeg" alt="Silver Logo" width="120">
 
-`CURSO`
+  # SILVER
 
-`DISCIPLINA`
+  `Analise e Desenvolvimento de Sistemas - PUC Minas`
 
-`SEMESTRE`
+  `Desenvolvimento de uma Aplicacao Distribuida`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+  `4° semestre / 2026`
+
+  ![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
+  ![React Native](https://img.shields.io/badge/React_Native-0.76-61DAFB?logo=react&logoColor=white)
+  ![Expo](https://img.shields.io/badge/Expo-55-000?logo=expo&logoColor=white)
+  ![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
+  ![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
+</div>
+
+Plataforma distribuida para controle financeiro pessoal e familiar, composta por uma **API REST** (Laravel), um **Dashboard Web** (Livewire) e um **aplicativo Mobile** (React Native / Expo).
 
 ## Integrantes
 
-* Nome completo do aluno 1
-* Nome completo do aluno 2
-* Nome completo do aluno 3
-* Nome completo do aluno 4
-* Nome completo do aluno 5
-* Nome completo do aluno 6
+- Adrian Sodre da Silva
+- Aecio Ribeiro Dantas Neto
+- Nathan David Reis
+- Victor da Silva Folgado
+- Vinicius Soares Pires e Luz
+- Yago Lopes Miranda
 
 ## Orientador
 
-* Nome completo do professor 1
+- Carolina Stephanie Jeronimo de Almeida
 
-## Instruções de utilização
+## Instrucoes de utilizacao
 
-Assim que a primeira versão do sistema estiver disponível, deverá complementar com as instruções de utilização. Descreva como instalar eventuais dependências e como executar a aplicação.
+Instrucoes detalhadas de instalacao e execucao local estao no [Guia do Codigo](src/README.md).
 
-# Documentação
+**Acesso rapido (producao):**
 
-<ol>
-<li><a href="docs/01-Documentação de Contexto.md"> Documentação de Contexto</a></li>
-<li><a href="docs/02-Especificação do Projeto.md"> Especificação do Projeto</a></li>
-<li><a href="docs/03-Metodologia.md"> Metodologia</a></li>
-<li><a href="docs/04-Projeto de Interface.md"> Projeto de Interface</a></li>
-<li><a href="docs/05-Arquitetura da Solução.md"> Arquitetura da Solução</a></li>
-<li><a href="docs/06-Template Padrão da Aplicação.md"> Template Padrão da Aplicação</a></li>
-<li><a href="docs/07-Programação de Funcionalidades.md"> Programação de Funcionalidades</a></li>
-<li><a href="docs/08-Registro de Testes Unitários.md"> Registro de Testes Unitários</a></li>
-<li><a href="docs/09-Registro de Testes de Integração.md"> Registro de Testes de Integração</a></li>
-<li><a href="docs/10-Registro de Testes de Sistema.md"> Registro de Testes de Sistema</a></li>
-<li><a href="docs/11-Registro de Contribuição.md"> Registro de Contribuição</a></li>
-<li><a href="docs/12-Apresentação do Projeto.md"> Apresentação do Projeto</a></li>
-<li><a href="docs/13-Referências.md"> Referências</a></li>
-</ol>
+- **Web**: [https://silver-backed-deploy-main-fgsfuz.free.laravel.cloud/](https://silver-backed-deploy-main-fgsfuz.free.laravel.cloud/)
+- **API**: disponivel no mesmo dominio do Laravel Cloud
+- **Status**: online
 
-# Código
+# Documentacao
 
-<li><a href="src/README.md"> Código Fonte</a></li>
+1. [Documentacao de Contexto](docs/01-Documenta%C3%A7%C3%A3o%20de%20Contexto.md)
+2. [Especificacao do Projeto](docs/02-Especifica%C3%A7%C3%A3o%20do%20Projeto.md)
+3. [Metodologia](docs/03-Metodologia.md)
+4. [Projeto de Interface](docs/04-Projeto%20de%20Interface.md)
+5. [Arquitetura da Solucao](docs/05-Arquitetura%20da%20Solu%C3%A7%C3%A3o.md)
+6. [Template Padrao da Aplicacao](docs/06-Template%20Padr%C3%A3o%20da%20Aplica%C3%A7%C3%A3o.md)
+7. [Programacao de Funcionalidades](docs/07-Programa%C3%A7%C3%A3o%20de%20Funcionalidades.md)
+8. [Registro de Testes Unitarios](docs/08-Registro%20de%20Testes%20Unit%C3%A1rios.md)
+9. [Registro de Testes de Integracao](docs/09-Registro%20de%20Testes%20de%20Integra%C3%A7%C3%A3o.md)
+10. [Registro de Testes de Sistema](docs/10-Registro%20de%20Testes%20de%20Sistema.md)
+11. [Registro de Contribuicao](docs/11-Registro%20de%20Contribui%C3%A7%C3%A3o.md)
+12. [Apresentacao do Projeto](docs/12-Apresenta%C3%A7%C3%A3o%20do%20Projeto.md)
+13. [Referencias](docs/13-Refer%C3%AAncias.md)
 
-# Apresentação
+# Codigo
 
-<li><a href="presentation/README.md"> Apresentação da solução</a></li>
+- [Codigo Fonte](src/README.md)
+
+# Apresentacao
+
+- [Apresentacao da solucao](presentation/README.md)

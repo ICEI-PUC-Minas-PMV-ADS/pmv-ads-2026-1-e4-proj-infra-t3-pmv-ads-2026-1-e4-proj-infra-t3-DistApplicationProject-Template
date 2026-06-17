@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:silver-backed-deploy-main-fgsfuz.free.laravel.cloud)",
+      "Bash(Get-ChildItem -Path \"d:\\\\faculdade\\\\pmv-ads-2026-1-e4-proj-infra-t3-silver\\\\src\\\\backend\" -Recurse -Directory)",
+      "Bash(Select-Object FullName)",
+      "Bash(dir \"c:\\\\Users\\\\nd738\\\\OneDrive\\\\Documentos\\\\PUC\\\\pmv-ads-2026-1-e4-proj-infra-t3-silver\\\\src\\\\backend\\\\database\")",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\nd738\\\\OneDrive\\\\Documentos\\\\PUC\\\\pmv-ads-2026-1-e4-proj-infra-t3-silver\\\\src\\\\mobile\" -Recurse)",
+      "Read(//mnt/c/Users/ADRIAN~1/AppData/Local/Temp/claude/d--faculdade-pmv-ads-2026-1-e4-proj-infra-t3-silver/2ea6b14a-a105-4354-9d0e-0d51b1d80495/tasks/**)",
+      "Read(//c/Users/Adrian Sodre/AppData/Local/Temp/claude/d--faculdade-pmv-ads-2026-1-e4-proj-infra-t3-silver/2ea6b14a-a105-4354-9d0e-0d51b1d80495/tasks/**)",
+      "Bash(Get-ChildItem -Path \"d:\\\\faculdade\\\\pmv-ads-2026-1-e4-proj-infra-t3-silver\\\\src\\\\mobile\" -Recurse -Directory)",
+      "Bash(Select-Object -ExpandProperty FullName)",
+      "Bash(Sort-Object)"
+    ]
+  }
+}
