@@ -1,0 +1,58 @@
+name: Build and deploy Usuarios.API to Azure Web App
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'src/backend/Usuarios.API/**'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up .NET Core
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.x'
+
+      - name: Build
+        run: dotnet build src/backend/Usuarios.API/Usuarios.API.csproj --configuration Release
+
+      - name: Publish
+        run: dotnet publish src/backend/Usuarios.API/Usuarios.API.csproj -c Release -o ${{env.DOTNET_ROOT}}/myapp
+
+      - name: Zip artifact
+        run: cd ${{env.DOTNET_ROOT}}/myapp && zip -r ../myapp.zip .
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: usuarios-app
+          path: ${{env.DOTNET_ROOT}}/myapp.zip
+
+  deploy:
+    runs-on: ubuntu-latest
+    needs: build
+    permissions:
+      contents: read
+
+    steps:
+      - name: Download artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: usuarios-app
+          path: ./artifact
+
+      - name: Deploy to Azure Web App
+        uses: azure/webapps-deploy@v3
+        with:
+          app-name: 'Usuario'
+          publish-profile: ${{ secrets.AZURE_PUBLISH_PROFILE }}
+          package: ./artifact/myapp.zip
